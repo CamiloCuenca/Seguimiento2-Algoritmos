@@ -96,3 +96,9 @@
 ```
 pip install -r requirements.txt
 ```
+
+### Para descargar el nltk
+
+```
+pip install bibtexparser nltk
+```
