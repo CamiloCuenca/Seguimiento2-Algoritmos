@@ -1,6 +1,6 @@
 import re
 
-def extraer_primeros_n_elementos(archivo_entrada, archivo_salida, n=100):
+def extraer_primeros_n_elementos(archivo_entrada, archivo_salida, n=500):
     """
     Extrae los primeros N elementos de un archivo .bib
     
@@ -44,7 +44,7 @@ def extraer_primeros_n_elementos(archivo_entrada, archivo_salida, n=100):
 if __name__ == "__main__":
     # Configura aquí los nombres de tus archivos
     archivo_entrada = "consolidado.bib"  # Tu archivo .bib original
-    archivo_salida = "primeros_100.bib"      # Archivo de salida
+    archivo_salida = "primeros_500.bib"      # Archivo de salida
     
     # Extraer los primeros 1000 elementos
-    extraer_primeros_n_elementos(archivo_entrada, archivo_salida, n=100)
+    extraer_primeros_n_elementos(archivo_entrada, archivo_salida, n=500)
